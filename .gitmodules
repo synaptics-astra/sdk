@@ -25,3 +25,6 @@
 [submodule "meta-lts-mixins"]
 	path = meta-lts-mixins
 	url = git://git.yoctoproject.org/meta-lts-mixins.git
+[submodule "meta-selinux"]
+	path = meta-selinux
+	url = git://git.yoctoproject.org/meta-selinux.git
