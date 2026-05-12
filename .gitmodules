@@ -28,3 +28,9 @@
 [submodule "meta-selinux"]
 	path = meta-selinux
 	url = git://git.yoctoproject.org/meta-selinux.git
+[submodule "meta-qt6"]
+	path = meta-qt6
+	url = https://code.qt.io/yocto/meta-qt6.git
+[submodule "meta-aws"]
+	path = meta-aws
+	url = https://github.com/aws4embeddedlinux/meta-aws.git
